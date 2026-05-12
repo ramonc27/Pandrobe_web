@@ -1,13 +1,13 @@
 # Pandrobe web
 
-Web estatica publica de Pandrobe.
+Public static website for Pandrobe.
 
-Paginas principales:
+Main pages:
 
-- `index.html`: presentacion de la app.
-- `privacidad.html`: politica de privacidad.
-- `Terminos.html`: terminos y condiciones.
-- `contacto.html`: soporte y contacto.
-- `Eliminar-cuenta.html`: instrucciones publicas para eliminar una cuenta.
+- `index.html`: app presentation.
+- `privacidad.html`: privacy policy.
+- `Terminos.html`: terms and conditions.
+- `contacto.html`: support and contact.
+- `Eliminar-cuenta.html`: public instructions for deleting an account.
 
-Email de soporte: `pandrobe.support@gmail.com`.
+Support email: `pandrobe.support@gmail.com`.

@@ -1,26 +1,26 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pandrobe - Tu armario social</title>
-  <meta name="description" content="Pandrobe es una app para guardar prendas, crear outfits, compartir estilo con amigos y pedir ropa prestada de forma sencilla." />
+  <title>Pandrobe - Your social wardrobe</title>
+  <meta name="description" content="Pandrobe is a social wardrobe app for saving clothing, building outfits, sharing style with friends and requesting items to borrow." />
   <link rel="icon" href="logo_pandrobe.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Inicio de Pandrobe">
+      <a class="brand" href="index.html" aria-label="Pandrobe home">
         <img src="logo_pandrobe.png" alt="Pandrobe" class="brand-logo" />
         <span>Pandrobe</span>
       </a>
-      <nav class="nav-links" aria-label="Navegacion principal">
-        <a href="#funciones">Funciones</a>
-        <a href="#capturas">Capturas</a>
-        <a href="privacidad.html">Privacidad</a>
-        <a href="Terminos.html">Terminos</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#inside">Inside the app</a>
+        <a href="privacidad.html">Privacy</a>
+        <a href="Terminos.html">Terms</a>
       </nav>
     </div>
   </header>
@@ -30,17 +30,17 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Share style. Wear good.</p>
-          <h1>Pandrobe convierte<br />tu ropa en un<br />armario digital vivo.</h1>
+          <h1>Pandrobe turns<br />your clothes into<br />a living wardrobe.</h1>
           <p class="hero-text">
-            Guarda tus prendas, publica outfits, descubre el estilo de tus amigos y organiza solicitudes de prestamo sin perder de vista que prenda es tuya y cual esta circulando.
+            Save your items, post outfits, explore your friends' style and manage borrow requests without losing track of what is yours and what is out on loan.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="mailto:pandrobe.support@gmail.com">Contactar soporte</a>
-            <a class="btn btn-secondary" href="#funciones">Ver la app</a>
+            <a class="btn btn-primary" href="mailto:pandrobe.support@gmail.com">Contact support</a>
+            <a class="btn btn-secondary" href="#features">Explore the app</a>
           </div>
         </div>
 
-        <div class="showcase" aria-label="Vista de Pandrobe">
+        <div class="showcase" aria-label="Pandrobe app preview">
           <div class="phone">
             <div class="phone-bar">
               <span>9:41</span>
@@ -49,125 +49,156 @@
             <div class="screen wardrobe-screen">
               <div class="screen-top">
                 <div>
-                  <span class="screen-kicker">Mi armario</span>
-                  <h2>Looks listos</h2>
+                  <span class="screen-kicker">My wardrobe</span>
+                  <h2>Ready looks</h2>
                 </div>
                 <span class="round-icon">+</span>
               </div>
               <div class="tabs">
-                <span class="active">Prendas</span>
+                <span class="active">Items</span>
                 <span>Outfits</span>
-                <span>Prestamos</span>
+                <span>Borrowed</span>
               </div>
               <div class="closet-grid">
                 <article>
-                  <div class="cloth sage">T-shirt</div>
-                  <strong>Camiseta verde</strong>
-                  <span>Disponible</span>
+                  <div class="cloth sage"><span class="garment tee"></span></div>
+                  <strong>Green tee</strong>
+                  <span>Available</span>
                 </article>
                 <article>
-                  <div class="cloth ink">Blazer</div>
-                  <strong>Blazer negro</strong>
-                  <span>En outfit</span>
+                  <div class="cloth ink"><span class="garment blazer"></span></div>
+                  <strong>Black blazer</strong>
+                  <span>In outfit</span>
                 </article>
                 <article>
-                  <div class="cloth denim">Jeans</div>
-                  <strong>Vaquero recto</strong>
-                  <span>Prestado</span>
+                  <div class="cloth denim"><span class="garment jeans"></span></div>
+                  <strong>Straight jeans</strong>
+                  <span>Borrowed out</span>
                 </article>
                 <article>
-                  <div class="cloth cream">Bolso</div>
-                  <strong>Bolso claro</strong>
-                  <span>Disponible</span>
+                  <div class="cloth cream"><span class="garment bag"></span></div>
+                  <strong>Cream bag</strong>
+                  <span>Available</span>
                 </article>
               </div>
               <div class="request-card">
-                <span>Solicitud</span>
-                <strong>Lucia quiere pedir tu chaqueta beige.</strong>
+                <span>Borrow request</span>
+                <strong>Lucia wants to borrow your beige jacket.</strong>
                 <div>
-                  <button>Aceptar</button>
-                  <button class="ghost">Revisar</button>
+                  <button>Accept</button>
+                  <button class="ghost">Review</button>
                 </div>
               </div>
             </div>
             <div class="tabbar">
-              <span>Armario</span>
-              <span>Buscar</span>
-              <span>Amigos</span>
+              <span>Wardrobe</span>
+              <span>Search</span>
+              <span>Friends</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="funciones" class="section-band">
+    <section id="features" class="section-band">
       <div class="container">
         <div class="section-title">
-          <p class="eyebrow">Pensada para cambiar ropa</p>
-          <h2>Orden, inspiracion y confianza antes de prestar una prenda.</h2>
+          <p class="eyebrow">Built for changing clothes</p>
+          <h2>Order, inspiration and trust before you lend an item.</h2>
         </div>
         <div class="features">
           <article class="feature">
             <span class="feature-icon">01</span>
-            <h3>Armario digital</h3>
-            <p>Sube fotos desde camara o galeria, clasifica prendas por tipo, color, marca, talla, patron, temporada y ubicacion.</p>
+            <h3>Digital wardrobe</h3>
+            <p>Add photos from your camera or gallery and classify clothing by type, color, brand, size, pattern, season and location.</p>
           </article>
           <article class="feature">
             <span class="feature-icon">02</span>
-            <h3>Outfits etiquetados</h3>
-            <p>Crea looks completos y vincula las prendas que los forman para recordar que combinaciones funcionan mejor.</p>
+            <h3>Tagged outfits</h3>
+            <p>Create full looks and link the exact wardrobe items used in each outfit, so every combination stays easy to remember.</p>
           </article>
           <article class="feature">
             <span class="feature-icon">03</span>
-            <h3>Amigos y prestamos</h3>
-            <p>Busca usuarios, visita perfiles, solicita prendas prestadas, acepta o rechaza peticiones y controla su estado.</p>
+            <h3>Friends and borrowing</h3>
+            <p>Find users, view profiles, request items, accept or reject borrow requests and keep each item's status clear.</p>
           </article>
           <article class="feature">
             <span class="feature-icon">04</span>
-            <h3>Feed social</h3>
-            <p>Comparte outfits, da likes, explora publicaciones de amigos y descubre prendas disponibles cerca de ti.</p>
+            <h3>Social style feed</h3>
+            <p>Share outfits, like looks from friends and discover available pieces through a visual feed built around real wardrobes.</p>
           </article>
           <article class="feature">
             <span class="feature-icon">05</span>
-            <h3>Chat privado</h3>
-            <p>Coordina detalles con tus amigos dentro de la app para cerrar entregas, devoluciones o cambios de plan.</p>
+            <h3>Private chat</h3>
+            <p>Coordinate handoffs, returns or outfit plans with friends directly inside the app.</p>
           </article>
           <article class="feature">
             <span class="feature-icon">06</span>
-            <h3>Moderacion y control</h3>
-            <p>Reporta contenido, bloquea usuarios, cambia email o contrasena y elimina tu cuenta desde ajustes.</p>
+            <h3>Safety controls</h3>
+            <p>Report content, block users, update email or password and delete your account from settings.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="capturas" class="section-band light">
+    <section id="inside" class="section-band light">
       <div class="container split">
         <div>
-          <p class="eyebrow">Pantallazos de la app</p>
-          <h2>Una experiencia visual para elegir, combinar y compartir ropa.</h2>
+          <p class="eyebrow">Inside the app</p>
+          <h2>Product moments that mirror Pandrobe's real flows.</h2>
           <p>
-            La web muestra pantallas basadas en los flujos reales de Pandrobe: armario, outfits, busqueda, solicitudes, amigos y mensajes.
+            These examples reflect what users can actually do in Pandrobe: build a wardrobe, tag garments inside an outfit, search clothing, request borrowed items and coordinate with friends.
           </p>
         </div>
-        <div class="screenshot-wall">
-          <div class="mini-screen">
-            <span>Outfits</span>
-            <div class="look-card tall"></div>
-            <strong>Weekend layers</strong>
-            <small>4 prendas etiquetadas</small>
+        <div class="app-flow">
+          <div class="flow-card outfit-builder">
+            <div class="flow-header">
+              <span>Outfit detail</span>
+              <strong>Weekend layers</strong>
+            </div>
+            <div class="outfit-layout">
+              <div class="outfit-photo">
+                <span class="garment blazer"></span>
+                <span class="garment tee"></span>
+                <span class="garment jeans"></span>
+              </div>
+              <div class="tag-list">
+                <span>Tagged items</span>
+                <p>Black blazer</p>
+                <p>Green tee</p>
+                <p>Straight jeans</p>
+              </div>
+            </div>
           </div>
-          <div class="mini-screen offset">
-            <span>Buscar</span>
-            <div class="search-line">Chaqueta negra</div>
-            <div class="result-row"></div>
-            <div class="result-row short"></div>
-            <div class="result-row"></div>
+          <div class="flow-card search-flow offset">
+            <div class="flow-header">
+              <span>Search</span>
+              <strong>Borrow-ready pieces</strong>
+            </div>
+            <div class="search-line">beige jacket</div>
+            <div class="result-item">
+              <span class="garment jacket"></span>
+              <div>
+                <strong>Beige jacket</strong>
+                <small>Available from Lucia</small>
+              </div>
+            </div>
+            <div class="result-item">
+              <span class="garment bag"></span>
+              <div>
+                <strong>Cream bag</strong>
+                <small>Request pending</small>
+              </div>
+            </div>
           </div>
-          <div class="mini-screen">
-            <span>Chat</span>
-            <p class="bubble">Te va bien devolverlo el viernes?</p>
-            <p class="bubble me">Si, despues de clase.</p>
+          <div class="flow-card chat-flow">
+            <div class="flow-header">
+              <span>Friends</span>
+              <strong>Borrow chat</strong>
+            </div>
+            <p class="bubble">Can I borrow the blazer on Friday?</p>
+            <p class="bubble me">Yes, I can bring it after class.</p>
+            <div class="status-pill">Request accepted</div>
           </div>
         </div>
       </div>
@@ -176,19 +207,19 @@
     <section class="section-band trust">
       <div class="container split">
         <div>
-          <p class="eyebrow">Listo para App Store</p>
-          <h2>Privacidad, soporte y eliminacion de cuenta publicados.</h2>
+          <p class="eyebrow">Ready for App Store review</p>
+          <h2>Public privacy, support and account deletion pages.</h2>
           <p>
-            Incluye enlaces publicos a politica de privacidad, terminos, contacto y eliminacion de cuenta, con cobertura de fotos, perfiles, amigos, chat, prestamos, reportes y proveedores tecnicos como Supabase.
+            Pandrobe includes public pages for privacy, terms, support and account deletion, covering photos, profiles, friends, chat, borrow requests, reports and technical providers such as Supabase.
           </p>
         </div>
         <div class="checks">
-          <span>Permisos de camara y galeria</span>
-          <span>Contenido generado por usuarios</span>
-          <span>Reportes y bloqueos</span>
-          <span>Eliminacion de cuenta</span>
-          <span>Datos de perfil y ubicacion</span>
-          <span>Soporte publico</span>
+          <span>Camera and gallery permissions</span>
+          <span>User-generated content</span>
+          <span>Reports and blocks</span>
+          <span>Account deletion</span>
+          <span>Profile and location data</span>
+          <span>Public support email</span>
         </div>
       </div>
     </section>
@@ -196,8 +227,8 @@
     <section class="cta-section">
       <div class="container cta">
         <div>
-          <h2>Soporte de Pandrobe</h2>
-          <p>Para privacidad, moderacion, incidencias de cuenta o ayuda con la app, escribe al soporte oficial.</p>
+          <h2>Pandrobe support</h2>
+          <p>For privacy, moderation, account issues or help using the app, contact the official support address.</p>
         </div>
         <a class="btn btn-primary" href="mailto:pandrobe.support@gmail.com">pandrobe.support@gmail.com</a>
       </div>
@@ -208,13 +239,13 @@
     <div class="container footer-grid">
       <div>
         <strong>Pandrobe</strong>
-        <span>&copy; 2026 Pandrobe. Todos los derechos reservados.</span>
+        <span>&copy; 2026 Pandrobe. All rights reserved.</span>
       </div>
       <div class="footer-links">
-        <a href="privacidad.html">Politica de privacidad</a>
-        <a href="Terminos.html">Terminos</a>
-        <a href="contacto.html">Contacto</a>
-        <a href="Eliminar-cuenta.html">Eliminar cuenta</a>
+        <a href="privacidad.html">Privacy Policy</a>
+        <a href="Terminos.html">Terms</a>
+        <a href="contacto.html">Contact</a>
+        <a href="Eliminar-cuenta.html">Delete account</a>
       </div>
     </div>
   </footer>

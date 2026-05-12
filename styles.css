@@ -162,8 +162,15 @@ h3 {
 }
 
 .hero-text {
+  width: min(100%, 620px);
   max-width: 620px;
   margin-bottom: 28px;
+  overflow-wrap: break-word;
+}
+
+.hero-copy,
+.showcase {
+  min-width: 0;
 }
 
 .actions {
@@ -234,7 +241,8 @@ h3 {
 }
 
 .screen-kicker,
-.mini-screen span {
+.flow-header span,
+.tag-list span {
   color: var(--sage-dark);
   font-size: 12px;
   font-weight: 850;
@@ -326,6 +334,98 @@ h3 {
 .ink { background: #232323; }
 .denim { background: var(--denim); }
 .cream { background: #d7c5aa; color: #30271d; }
+
+.garment {
+  position: relative;
+  display: block;
+  width: 52px;
+  height: 46px;
+}
+
+.garment::before,
+.garment::after {
+  content: "";
+  position: absolute;
+  display: block;
+}
+
+.garment.tee::before {
+  left: 10px;
+  top: 10px;
+  width: 32px;
+  height: 27px;
+  border-radius: 7px 7px 4px 4px;
+  background: currentColor;
+}
+
+.garment.tee::after {
+  left: 2px;
+  top: 9px;
+  width: 48px;
+  height: 18px;
+  border-radius: 10px 10px 3px 3px;
+  background: currentColor;
+  clip-path: polygon(0 18%, 24% 0, 39% 16%, 61% 16%, 76% 0, 100% 18%, 86% 100%, 68% 78%, 68% 100%, 32% 100%, 32% 78%, 14% 100%);
+}
+
+.garment.blazer::before {
+  left: 8px;
+  top: 7px;
+  width: 36px;
+  height: 35px;
+  border-radius: 10px 10px 5px 5px;
+  background: currentColor;
+  clip-path: polygon(12% 0, 38% 0, 50% 42%, 62% 0, 88% 0, 100% 100%, 0 100%);
+}
+
+.garment.jeans::before {
+  left: 11px;
+  top: 5px;
+  width: 30px;
+  height: 38px;
+  border-radius: 5px 5px 8px 8px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 0, 86% 100%, 58% 100%, 50% 35%, 42% 100%, 14% 100%);
+}
+
+.garment.bag::before {
+  left: 8px;
+  top: 17px;
+  width: 36px;
+  height: 24px;
+  border-radius: 7px 7px 9px 9px;
+  background: currentColor;
+}
+
+.garment.bag::after {
+  left: 17px;
+  top: 8px;
+  width: 18px;
+  height: 16px;
+  border: 4px solid currentColor;
+  border-bottom: 0;
+  border-radius: 18px 18px 0 0;
+}
+
+.garment.jacket::before {
+  left: 7px;
+  top: 8px;
+  width: 38px;
+  height: 34px;
+  border-radius: 9px 9px 5px 5px;
+  background: currentColor;
+  clip-path: polygon(8% 0, 36% 0, 50% 28%, 64% 0, 92% 0, 100% 100%, 58% 100%, 50% 52%, 42% 100%, 0 100%);
+}
+
+.cloth .garment,
+.outfit-photo .garment {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.cloth.cream .garment,
+.result-item .garment {
+  color: #3b3128;
+}
 
 .request-card {
   margin-top: 12px;
@@ -435,7 +535,7 @@ h3 {
   align-items: center;
 }
 
-.screenshot-wall {
+.app-flow {
   min-width: 0;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -443,9 +543,9 @@ h3 {
   align-items: center;
 }
 
-.mini-screen {
+.flow-card {
   min-width: 0;
-  min-height: 250px;
+  min-height: 286px;
   border: 1px solid var(--line);
   border-radius: 24px;
   background: #fff;
@@ -453,27 +553,80 @@ h3 {
   box-shadow: var(--shadow);
 }
 
-.mini-screen.offset {
+.flow-card.offset {
   transform: translateY(24px);
 }
 
-.look-card,
-.result-row {
-  margin: 12px 0;
-  border-radius: 14px;
-  background: linear-gradient(135deg, var(--sage), var(--rose));
+.flow-header {
+  margin-bottom: 12px;
 }
 
-.look-card.tall {
-  height: 132px;
+.flow-header strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.18;
 }
 
-.mini-screen strong,
-.mini-screen small {
+.outfit-layout {
+  display: grid;
+  gap: 10px;
+}
+
+.outfit-photo {
+  position: relative;
+  min-height: 142px;
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(148, 165, 132, 0.86), rgba(217, 155, 143, 0.82)),
+    #eee8df;
+  overflow: hidden;
+}
+
+.outfit-photo .garment {
+  position: absolute;
+  transform: scale(1.28);
+}
+
+.outfit-photo .blazer {
+  left: 48%;
+  top: 20%;
+  color: #1f1d1a;
+}
+
+.outfit-photo .tee {
+  left: 24%;
+  top: 22%;
+  color: #fbf7f0;
+}
+
+.outfit-photo .jeans {
+  left: 36%;
+  top: 56%;
+  color: #5f7897;
+}
+
+.tag-list {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.tag-list p {
+  margin-top: 7px;
+  border-radius: 999px;
+  background: var(--soft);
+  padding: 7px 10px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.flow-card strong,
+.flow-card small {
   display: block;
 }
 
-.mini-screen small {
+.flow-card small {
   color: var(--muted);
 }
 
@@ -487,13 +640,31 @@ h3 {
   font-weight: 800;
 }
 
-.result-row {
-  height: 44px;
+.result-item {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fffdf8;
+  padding: 10px;
+}
+
+.result-item > .garment {
+  width: 44px;
+  height: 42px;
+  border-radius: 12px;
   background: #eee8df;
 }
 
-.result-row.short {
-  width: 72%;
+.result-item .jacket {
+  color: #b99f7d;
+}
+
+.result-item .bag {
+  color: #d7c5aa;
 }
 
 .bubble {
@@ -511,6 +682,16 @@ h3 {
   border-radius: 18px 18px 5px 18px;
   background: var(--sage);
   color: #fff;
+}
+
+.status-pill {
+  width: fit-content;
+  border-radius: 999px;
+  background: rgba(148, 165, 132, 0.18);
+  color: var(--sage-dark);
+  padding: 8px 11px;
+  font-size: 12px;
+  font-weight: 900;
 }
 
 .trust {
@@ -664,7 +845,7 @@ h3 {
     margin-left: 0;
   }
 
-  .screenshot-wall {
+  .app-flow {
     max-width: 680px;
     margin: 0 auto;
   }
@@ -710,6 +891,11 @@ h3 {
     font-size: 16px;
   }
 
+  .hero-text {
+    width: min(100%, 320px);
+    max-width: 320px;
+  }
+
   .actions {
     flex-direction: column;
   }
@@ -740,16 +926,16 @@ h3 {
     padding: 54px 0;
   }
 
-  .screenshot-wall {
+  .app-flow {
     grid-template-columns: 1fr;
     gap: 12px;
   }
 
-  .mini-screen {
-    min-height: 210px;
+  .flow-card {
+    min-height: auto;
   }
 
-  .mini-screen.offset {
+  .flow-card.offset {
     transform: none;
   }
 }
